@@ -1,5 +1,18 @@
 # cs2-c4-damage
 
+> [!WARNING]
+> **已弃用（Deprecated）—— 本项目已停止主动维护。**
+>
+> Valve 已在 CS2 官方 Game State Integration（`allplayers[*].state.health_c4_preview`）中原生提供 C4 爆炸后生命值预览字段。本项目现已停止功能开发与主动维护，原计划的 Rust 化及后续地图资源扩展均已取消。
+>
+> **迁移指南：** 下游使用方（如观战 HUD 与赛事直播叠加层）应直接迁移至 CS2 官方 GSI 的 `allplayers[*].state.health_c4_preview` 字段：
+>
+> - 仅在炸弹状态为 `planted` 或 `defusing` 期间读取 `health_c4_preview`。
+> - `0` 为有效致死值（表示爆炸后剩余 0 HP）。
+> - 字段缺失（`undefined`）代表当前暂无可用预览。
+>
+> 现有源码、研究致谢、许可证与历史文档均原样保留，供参考与归档。
+
 面向自定义 CS2 HUD 的即插即用 C4 伤害预测库。运行时无需安装 CS2、提取游戏资源或联网。
 
 [![npm version](https://img.shields.io/npm/v/cs2-c4-damage?logo=npm)](https://www.npmjs.com/package/cs2-c4-damage)
