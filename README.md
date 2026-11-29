@@ -1,5 +1,18 @@
 # cs2-c4-damage
 
+> [!WARNING]
+> **Deprecated — No longer actively maintained.**
+>
+> Valve now exposes a native post-explosion health preview field directly in CS2 Game State Integration (`allplayers[*].state.health_c4_preview`). Feature development and active maintenance for this project have stopped, and planned Rust rewrites and future map resource expansions are cancelled.
+>
+> **Migration:** Downstream consumers (such as spectator HUDs and broadcast overlays) should migrate directly to `allplayers[*].state.health_c4_preview` in CS2 GSI:
+>
+> - Read `health_c4_preview` only while the bomb state is `planted` or `defusing`.
+> - Treat `0` as a valid lethal value (`0` HP remaining).
+> - Treat a missing/undefined field as no preview currently available.
+>
+> Existing source code, research credits, licenses, and historical documentation remain preserved as-is for reference.
+
 Drop-in CS2 C4 damage prediction for custom HUDs — no CS2 installation, extraction or runtime network access required.
 
 [![npm version](https://img.shields.io/npm/v/cs2-c4-damage?logo=npm)](https://www.npmjs.com/package/cs2-c4-damage)

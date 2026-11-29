@@ -1,7 +1,7 @@
 {
   "name": "cs2-c4-damage",
   "version": "0.1.1",
-  "description": "CS2 C4 damage prediction for custom HUDs and broadcast overlays — bundled data for 10 maps, GSI adapters, and zero runtime npm dependencies.",
+  "description": "[Deprecated] Superseded by native CS2 GSI allplayers[*].state.health_c4_preview. Legacy CS2 C4 damage prediction for custom HUDs and broadcast overlays.",
   "type": "module",
   "license": "Apache-2.0",
   "engines": {
